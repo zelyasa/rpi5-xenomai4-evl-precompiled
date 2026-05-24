@@ -1,0 +1,18 @@
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Large generated images
+*.img
+*.img.gz
+
+# Keep artifacts allowed for now.
+# Later, if files are too large, we will upload them to GitHub Releases instead of Git.

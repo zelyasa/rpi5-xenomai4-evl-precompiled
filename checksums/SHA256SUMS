@@ -1,0 +1,4 @@
+a7b6c13616aba4fdf4afef532a3e06c2f74945bc17c95f3ef39c6415a6419e1f  artifacts/inst_boot.rpi5.tar.gz
+68eb72434ed04a837e4549f9d451e62c1b64066ae4a51da132ba6e4248255bd8  artifacts/linux-headers-6.6.74-v8-16k-evl-xenomai-4_0.0.1_arm64.deb
+96bc7105e74030c4ef3802143a184ed74b4d7521d2ec00437918e4ebe4b1ff4c  artifacts/modules-6.6.74-v8-16k-evl-xenomai-4.rpi5.tar.gz
+60edc554daea0565bbf1a78f95df668ffae78f7a6c3aa0a5e871ad5957d2f9da  artifacts/xenomai-4-r50-rtflex_0.0.1_aarch64.deb

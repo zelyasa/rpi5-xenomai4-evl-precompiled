@@ -1,0 +1,35 @@
+# License
+
+This repository contains mixed-licensed material.
+
+## Original scripts
+
+Original scripts written for this repository are released under the MIT License.
+
+SPDX-License-Identifier: MIT
+
+## Documentation
+
+Original documentation written for this repository is released under the Creative Commons Attribution-ShareAlike 4.0 International License.
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+## Kernel-related files
+
+Linux kernel images, kernel modules, EVL/Dovetail-related kernel files, kernel configuration files, and derived kernel artifacts follow the upstream Linux/EVL licensing terms, mainly GPL-2.0-only.
+
+SPDX-License-Identifier: GPL-2.0-only
+
+## User-space EVL/libevl files
+
+User-space EVL/libevl components keep their upstream license, mainly MIT.
+
+## Important note
+
+This project does not claim ownership of Xenomai, EVL, Dovetail, Raspberry Pi Linux, or the Linux kernel.
+
+The original upstream projects keep their own licenses and copyrights.
+
+## Disclaimer
+
+This project is unofficial and is not affiliated with Raspberry Pi Ltd., the Xenomai project, or the EVL project.

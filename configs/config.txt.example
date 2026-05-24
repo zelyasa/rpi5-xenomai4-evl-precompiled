@@ -1,0 +1,7 @@
+# Example Raspberry Pi 5 boot configuration block for Xenomai 4 / EVL
+
+[pi5]
+os_check=0
+os_prefix=bookworm64.way.xenomai-4/
+kernel=kernel8-rpi5-bb-custom.img
+arm_64bit=1

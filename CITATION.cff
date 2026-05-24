@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Unofficial Precompiled Xenomai 4 / EVL Package for Raspberry Pi 5"
+message: "If you use this project, please cite it using the metadata below."
+type: software
+
+authors:
+  - family-names: "Zagmouzi"
+    given-names: "Abderrahmane Elyas"
+    affiliation: "Université Ibn Zohr, Aït Melloul - Master Intelligence Artificielle et Systèmes Embarqués"
+    
+version: "0.1.0"
+date-released: "2026-05-17"
+
+repository-code: "https://github.com/zelyasa/rpi5-xenomai4-evl-precompiled"
+
+abstract: "Ready-to-install unofficial Xenomai 4 / EVL package for Raspberry Pi 5, including boot files, kernel modules, headers, user-space tools, validation steps, and latency-test results."
+
+keywords:
+  - Raspberry Pi 5
+  - Xenomai 4
+  - EVL
+  - real-time Linux
+  - PREEMPT_RT
+  - embedded Linux
+  - ARM64
+  - aarch64
+
+license: "GPL-2.0-only"
