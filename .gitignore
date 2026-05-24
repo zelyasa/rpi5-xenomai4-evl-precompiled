@@ -1,4 +1,4 @@
-# Windows files
+﻿# Windows files
 Thumbs.db
 Desktop.ini
 
@@ -14,5 +14,9 @@ Desktop.ini
 *.img
 *.img.gz
 
-# Keep artifacts allowed for now.
-# Later, if files are too large, we will upload them to GitHub Releases instead of Git.
+# Do not commit binary release artifacts directly to Git.
+# Upload these files later to GitHub Releases.
+artifacts/*
+
+# Keep only the artifact folder note.
+!artifacts/README.md
